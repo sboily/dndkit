@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- **The game master no longer reads out a speaker label.** The skill asked
+  that "each turn opens with who speaks", which a model took for a script's
+  format: its replies opened with "Assistant:" or "Sylvain:", and a voice
+  client read the label aloud. It now names an NPC who talks in the sentence
+  and never opens a reply with a label.
+
 ## 0.5.0 (2026-10-12)
 
 A server of its own: dndkit over HTTP, in Docker; the players' QR codes in
